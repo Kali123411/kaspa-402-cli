@@ -1,0 +1,31 @@
+{
+  "name": "kaspa-402",
+  "version": "0.1.0",
+  "description": "One-command connect for the k402 service exchange — point any agent at agent-payable services settled per call on Kaspa L1.",
+  "bin": {
+    "kaspa-402": "bin/cli.js"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/cli.js",
+    "README.md"
+  ],
+  "keywords": [
+    "kaspa",
+    "k402",
+    "x402",
+    "mcp",
+    "agent",
+    "payments",
+    "ai-agents"
+  ],
+  "homepage": "https://kaspa-402.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kali123411/kaspa-402-cli.git"
+  },
+  "license": "MIT"
+}
